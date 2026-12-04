@@ -1,10 +1,3 @@
-"""
-Retail Sales & Customer Insights Analyzer
------------------------------------------
-End-to-end retail data cleaning, statistical profiling, and business reporting
-pipeline built with Python, Pandas, and NumPy.
-"""
-
 from pathlib import Path
 import numpy as np
 import pandas as pd
