@@ -18,19 +18,6 @@ An end-to-end retail data analytics pipeline built with **Python, Pandas, and Nu
 - **Language:** Python 3.10+
 - **Libraries:** Pandas, NumPy
 
-## Project Structure
-
-```text
-Retail-Sales-Customer-Insights-Analyzer/
-├── analyzer.py                 # Main data cleaning, NumPy stats & reporting pipeline
-├── requirements.txt            # Python dependencies (pandas, numpy)
-├── data/
-│   └── retail_sales_raw.csv    # Raw transaction dataset (462 rows with duplicates & nulls)
-├── output/
-│   ├── cleaned_retail_sales.csv # Deduplicated & enriched dataset
-│   └── executive_summary.md     # Generated KPI & category insights report
-└── README.md                   # Project documentation
-```
 
 ## How to Run
 
