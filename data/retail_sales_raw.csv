@@ -1,0 +1,463 @@
+order_id,order_timestamp,customer_id,customer_segment,city,category,quantity,unit_price,discount_pct,payment_method
+ORD-10001,2026-07-07 22:05:00,CUST-1107,Regular,Ahmednagar,Groceries,3.0,1208.42,10.0,Cash on Delivery
+ORD-10002,2026-06-17 10:33:00,CUST-1116,New,Delhi,Groceries,1.0,2091.35,0.0,Net Banking
+ORD-10003,2026-09-09 19:09:00,CUST-1105,Regular,Delhi,Groceries,1.0,646.67,0.0,UPI
+ORD-10004,2026-11-20 20:26:00,CUST-1099,Regular,Hyderabad,Electronics,1.0,14580.89,10.0,UPI
+ORD-10005,2026-10-24 18:47:00,CUST-1099,Regular,Bengaluru,Groceries,1.0,520.43,0.0,UPI
+ORD-10006,2026-09-14 17:38:00,CUST-1079,Regular,Pune,Groceries,2.0,,10.0,UPI
+ORD-10007,2026-11-15 18:17:00,CUST-1078,New,Pune,Beauty & Personal Care,1.0,705.18,0.0,UPI
+ORD-10008,2026-10-10 16:09:00,CUST-1022,Regular,Delhi,Electronics,2.0,3975.32,5.0,Credit Card
+ORD-10009,2026-08-07 19:54:00,CUST-1038,Regular,Bengaluru,Apparel,1.0,805.77,20.0,UPI
+ORD-10010,2026-10-11 17:18:00,CUST-1025,Regular,Bengaluru,Electronics,1.0,26320.57,0.0,Credit Card
+ORD-10011,2026-10-23 16:02:00,CUST-1047,Regular,Mumbai,Home & Kitchen,1.0,5012.91,5.0,Cash on Delivery
+ORD-10012,2026-06-28 16:57:00,CUST-1110,New,Bengaluru,Home & Kitchen,2.0,2861.78,0.0,Credit Card
+ORD-10013,2026-11-03 09:26:00,CUST-1116,Regular,Nashik,Home & Kitchen,1.0,2294.53,5.0,Debit Card
+ORD-10014,2026-07-29 21:06:00,CUST-1033,New,  delhi ,Apparel,2.0,2806.98,10.0,Debit Card
+ORD-10015,2026-11-13 21:15:00,CUST-1024,New,  mumbai ,Apparel,1.0,3834.15,5.0,Debit Card
+ORD-10016,2026-06-05 18:46:00,CUST-1053,New,Nashik,Beauty & Personal Care,2.0,1991.22,0.0,UPI
+ORD-10017,2026-08-07 20:35:00,CUST-1028,Regular,Pune,Electronics,1.0,24354.6,0.0,UPI
+ORD-10018,2026-11-25 16:07:00,CUST-1098,Premium,Delhi,Electronics,1.0,7814.54,10.0,Debit Card
+ORD-10019,2026-11-26 16:18:00,CUST-1093,Regular,Bengaluru,Electronics,4.0,4902.23,5.0,Credit Card
+ORD-10020,2026-06-02 18:57:00,CUST-1131,Regular,Mumbai,Home & Kitchen,1.0,1150.87,5.0,UPI
+ORD-10021,2026-10-19 20:36:00,CUST-1085,Premium,Ahmednagar,Beauty & Personal Care,1.0,1802.79,5.0,Net Banking
+ORD-10022,2026-11-01 11:48:00,CUST-1010,Regular,Delhi,Apparel,1.0,1366.44,10.0,UPI
+ORD-10023,2026-08-23 09:06:00,CUST-1008,Premium,Hyderabad,Books & Stationery,1.0,372.47,0.0,UPI
+ORD-10024,2026-09-07 12:02:00,CUST-1034,Regular,Delhi,Apparel,3.0,2264.84,15.0,UPI
+ORD-10025,2026-08-13 10:55:00,CUST-1119,Premium,Ahmednagar,Home & Kitchen,3.0,1120.87,0.0,Credit Card
+ORD-10026,2026-11-24 15:51:00,CUST-1054,Regular,Ahmednagar,Groceries,2.0,508.47,5.0,UPI
+ORD-10027,2026-08-19 19:22:00,CUST-1042,Regular,Mumbai,Apparel,1.0,1785.29,0.0,Credit Card
+ORD-10028,2026-10-19 13:37:00,CUST-1103,Regular,Mumbai,Beauty & Personal Care,3.0,1521.55,5.0,Credit Card
+ORD-10029,2026-10-11 21:08:00,CUST-1113,New,Mumbai,Electronics,1.0,21456.18,20.0,UPI
+ORD-10030,2026-06-24 17:33:00,CUST-1066,Regular,Bengaluru,Home & Kitchen,2.0,1073.85,0.0,Credit Card
+ORD-10031,2026-08-29 14:39:00,CUST-1109,Premium,Delhi,Books & Stationery,1.0,310.64,0.0,UPI
+ORD-10032,2026-06-16 15:56:00,CUST-1054,Premium,Ahmednagar,Apparel,1.0,1599.54,0.0,Credit Card
+ORD-10033,2026-08-17 20:07:00,CUST-1090,Regular,Delhi,Apparel,2.0,3952.21,20.0,Credit Card
+ORD-10034,2026-06-03 21:18:00,CUST-1110,Regular,Ahmednagar,Beauty & Personal Care,1.0,824.95,5.0,Net Banking
+ORD-10035,2026-09-23 21:05:00,CUST-1005,Regular,Delhi,Electronics,2.0,28974.38,10.0,Net Banking
+ORD-10036,2026-10-29 20:36:00,CUST-1034,New,Delhi,Groceries,1.0,282.17,0.0,Debit Card
+ORD-10037,2026-06-21 16:07:00,CUST-1105,Premium,Bengaluru,Groceries,1.0,2126.35,0.0,UPI
+ORD-10038,2026-09-02 18:03:00,CUST-1006,Regular,Pune,Apparel,5.0,2983.67,10.0,UPI
+ORD-10039,2026-11-07 11:34:00,CUST-1133,Premium,Mumbai,Books & Stationery,3.0,768.06,10.0,Cash on Delivery
+ORD-10040,2026-06-24 11:07:00,CUST-1039,Premium,Delhi,Electronics,1.0,15478.7,5.0,UPI
+ORD-10041,2026-11-16 14:02:00,CUST-1067,Premium,Bengaluru,Apparel,2.0,1260.7,0.0,Credit Card
+ORD-10042,2026-07-07 18:25:00,CUST-1051,New,Bengaluru,Groceries,3.0,926.29,5.0,Credit Card
+ORD-10043,2026-08-10 11:29:00,CUST-1011,Regular,Pune,Home & Kitchen,1.0,6078.08,15.0,UPI
+ORD-10044,2026-10-08 14:51:00,CUST-1022,New,Hyderabad,Apparel,1.0,3098.42,15.0,Cash on Delivery
+ORD-10045,2026-10-16 18:23:00,CUST-1002,Regular,Nashik,Groceries,2.0,914.21,10.0,Net Banking
+ORD-10046,2026-09-28 15:08:00,CUST-1055,Regular,Ahmednagar,Books & Stationery,3.0,899.56,20.0,UPI
+ORD-10047,2026-07-06 16:17:00,CUST-1083,New,Delhi,Electronics,1.0,26444.35,0.0,Credit Card
+ORD-10048,2026-10-11 17:21:00,CUST-1048,New,Delhi,Groceries,3.0,1740.47,0.0,Credit Card
+ORD-10049,2026-09-15 17:29:00,CUST-1015,Regular,Bengaluru,Beauty & Personal Care,3.0,1393.89,0.0,UPI
+ORD-10050,2026-08-16 18:18:00,CUST-1002,New,Bengaluru,Electronics,4.0,2181.64,5.0,Credit Card
+ORD-10051,2026-07-23 20:57:00,CUST-1122,Premium,Bengaluru,Home & Kitchen,4.0,5805.17,10.0,Credit Card
+ORD-10052,2026-11-25 13:44:00,CUST-1018,New,  pune ,Books & Stationery,1.0,1478.18,10.0,Credit Card
+ORD-10053,2026-07-11 20:33:00,CUST-1130,Regular,Mumbai,Books & Stationery,3.0,,0.0,UPI
+ORD-10054,2026-10-14 20:44:00,CUST-1007,Regular,Nashik,Groceries,3.0,1839.49,15.0,Credit Card
+ORD-10055,2026-09-20 12:40:00,CUST-1120,Premium,Nashik,Groceries,1.0,267.1,15.0,UPI
+ORD-10056,2026-10-02 19:20:00,CUST-1114,Regular,Nashik,Apparel,1.0,3601.95,0.0,Credit Card
+ORD-10057,2026-08-30 16:54:00,CUST-1019,Regular,Nashik,Books & Stationery,2.0,1095.19,5.0,Credit Card
+ORD-10058,2026-11-24 17:45:00,CUST-1040,New,Delhi,Home & Kitchen,1.0,2836.38,20.0,Credit Card
+ORD-10059,2026-11-04 13:14:00,CUST-1022,Premium,Mumbai,Groceries,2.0,1557.71,0.0,Debit Card
+ORD-10060,2026-07-17 21:48:00,CUST-1111,Premium,Mumbai,Apparel,5.0,2165.9,10.0,Cash on Delivery
+ORD-10061,2026-10-14 09:06:00,CUST-1035,Regular,Pune,Home & Kitchen,1.0,3473.1,20.0,UPI
+ORD-10062,2026-08-22 13:12:00,CUST-1056,New,Bengaluru,Electronics,1.0,,10.0,UPI
+ORD-10063,2026-09-09 20:46:00,CUST-1037,Premium,Bengaluru,Home & Kitchen,1.0,3874.46,5.0,UPI
+ORD-10064,2026-11-06 11:42:00,CUST-1007,Regular,Hyderabad,Apparel,,3755.35,5.0,UPI
+ORD-10065,2026-07-13 20:35:00,CUST-1001,Premium,Bengaluru,Electronics,1.0,18553.11,5.0,Net Banking
+ORD-10066,2026-11-14 14:59:00,CUST-1114,Regular,Ahmednagar,Apparel,1.0,3714.78,10.0,UPI
+ORD-10067,2026-08-10 11:01:00,CUST-1102,New,Hyderabad,Apparel,1.0,772.38,0.0,Credit Card
+ORD-10068,2026-10-24 22:30:00,CUST-1001,Regular,  mumbai ,Electronics,2.0,5451.26,0.0,Net Banking
+ORD-10069,2026-10-11 18:03:00,CUST-1042,Premium,Pune,Beauty & Personal Care,,1294.59,0.0,UPI
+ORD-10070,2026-09-05 19:23:00,CUST-1102,Regular,Bengaluru,Beauty & Personal Care,2.0,743.65,5.0,Credit Card
+ORD-10071,2026-11-19 20:05:00,CUST-1056,Regular,Hyderabad,Electronics,2.0,23389.79,5.0,UPI
+ORD-10072,2026-11-09 20:44:00,CUST-1054,Premium,Hyderabad,Beauty & Personal Care,1.0,2028.54,5.0,Credit Card
+ORD-10073,2026-09-01 12:05:00,CUST-1105,Premium,  bengaluru ,Electronics,3.0,26358.27,10.0,Net Banking
+ORD-10074,2026-08-10 18:24:00,CUST-1131,Regular,Hyderabad,Apparel,2.0,1615.96,5.0,UPI
+ORD-10075,2026-10-12 10:14:00,CUST-1106,Regular,Bengaluru,Electronics,1.0,20324.46,20.0,Credit Card
+ORD-10076,2026-06-17 18:57:00,CUST-1070,Premium,Hyderabad,Home & Kitchen,1.0,2241.02,5.0,Net Banking
+ORD-10077,2026-09-16 11:04:00,CUST-1043,Premium,Delhi,Beauty & Personal Care,5.0,2168.91,20.0,Credit Card
+ORD-10078,2026-08-08 19:35:00,CUST-1042,Premium,Ahmednagar,Electronics,1.0,8463.53,15.0,UPI
+ORD-10079,2026-08-10 20:15:00,CUST-1026,Premium,Hyderabad,Books & Stationery,4.0,311.88,0.0,Net Banking
+ORD-10080,2026-07-31 11:14:00,CUST-1132,Regular,Pune,Beauty & Personal Care,2.0,910.68,0.0,Credit Card
+ORD-10081,2026-07-04 16:57:00,CUST-1134,Regular,Ahmednagar,Home & Kitchen,1.0,3484.4,0.0,UPI
+ORD-10082,2026-06-14 14:27:00,CUST-1075,Premium,Bengaluru,Electronics,1.0,26712.33,10.0,Credit Card
+ORD-10083,2026-11-18 20:20:00,CUST-1088,New,Hyderabad,Electronics,1.0,26817.31,0.0,UPI
+ORD-10084,2026-11-08 15:03:00,CUST-1019,New,Ahmednagar,Home & Kitchen,5.0,415.39,0.0,UPI
+ORD-10085,2026-06-14 21:28:00,CUST-1048,Regular,Bengaluru,Groceries,2.0,1259.53,5.0,Credit Card
+ORD-10086,2026-10-16 13:39:00,CUST-1133,Premium,Nashik,Beauty & Personal Care,5.0,1710.76,5.0,Debit Card
+ORD-10087,2026-08-13 14:20:00,CUST-1062,Premium,Bengaluru,Home & Kitchen,1.0,6839.31,10.0,Debit Card
+ORD-10088,2026-11-19 12:51:00,CUST-1094,Regular,Delhi,Electronics,1.0,10479.04,10.0,Debit Card
+ORD-10089,2026-10-19 18:57:00,CUST-1036,Regular,Ahmednagar,Beauty & Personal Care,2.0,643.92,10.0,Debit Card
+ORD-10090,2026-08-06 21:26:00,CUST-1120,Premium,Ahmednagar,Electronics,3.0,12500.69,10.0,UPI
+ORD-10091,2026-11-19 19:58:00,CUST-1108,Regular,Delhi,Apparel,4.0,3693.35,15.0,Credit Card
+ORD-10092,2026-07-23 20:13:00,CUST-1121,Premium,Nashik,Apparel,2.0,,5.0,Net Banking
+ORD-10093,2026-08-22 12:59:00,CUST-1022,New,Delhi,Electronics,1.0,22793.24,5.0,UPI
+ORD-10094,2026-07-11 11:39:00,CUST-1117,Regular,Hyderabad,Electronics,1.0,23244.29,15.0,Debit Card
+ORD-10095,2026-06-20 19:05:00,CUST-1137,Regular,Pune,Groceries,5.0,2480.7,5.0,Debit Card
+ORD-10096,2026-11-19 13:24:00,CUST-1105,Regular,Mumbai,Apparel,3.0,3255.12,15.0,Net Banking
+ORD-10097,2026-09-02 08:03:00,CUST-1062,New,Pune,Electronics,2.0,,0.0,UPI
+ORD-10098,2026-08-23 10:49:00,CUST-1056,Regular,Nashik,Electronics,3.0,25171.03,5.0,Debit Card
+ORD-10099,2026-09-27 11:45:00,CUST-1013,Regular,Ahmednagar,Home & Kitchen,1.0,3011.12,0.0,Cash on Delivery
+ORD-10100,2026-07-04 22:52:00,CUST-1123,Regular,Delhi,Electronics,1.0,19471.35,5.0,Debit Card
+ORD-10101,2026-08-24 09:01:00,CUST-1085,Premium,Delhi,Home & Kitchen,3.0,4310.45,10.0,Net Banking
+ORD-10102,2026-06-30 17:18:00,CUST-1095,New,Hyderabad,Home & Kitchen,1.0,,5.0,Credit Card
+ORD-10103,2026-11-01 10:56:00,CUST-1031,Regular,Nashik,Electronics,1.0,25981.26,5.0,UPI
+ORD-10104,2026-09-28 13:51:00,CUST-1051,Premium,  nashik ,Electronics,1.0,13124.19,0.0,UPI
+ORD-10105,2026-06-10 18:06:00,CUST-1018,Regular,Nashik,Beauty & Personal Care,1.0,2061.85,0.0,Cash on Delivery
+ORD-10106,2026-06-16 20:34:00,CUST-1024,New,Delhi,Electronics,1.0,12533.79,20.0,UPI
+ORD-10107,2026-07-10 11:11:00,CUST-1122,Regular,Ahmednagar,Apparel,1.0,2545.63,0.0,Credit Card
+ORD-10108,2026-07-20 17:27:00,CUST-1065,Regular,Nashik,Books & Stationery,1.0,1408.25,0.0,UPI
+ORD-10109,2026-11-05 17:12:00,CUST-1106,Premium,Ahmednagar,Electronics,2.0,6065.72,5.0,Debit Card
+ORD-10110,2026-11-16 08:34:00,CUST-1006,Premium,Hyderabad,Electronics,,27500.8,20.0,Net Banking
+ORD-10111,2026-11-19 20:19:00,CUST-1053,Premium,Delhi,Home & Kitchen,1.0,3705.88,10.0,Credit Card
+ORD-10112,2026-11-03 18:11:00,CUST-1123,Regular,Delhi,Home & Kitchen,5.0,7253.45,15.0,Credit Card
+ORD-10113,2026-06-24 11:25:00,CUST-1112,New,Delhi,Books & Stationery,1.0,968.74,5.0,UPI
+ORD-10114,2026-09-23 14:40:00,CUST-1087,Regular,  ahmednagar ,Home & Kitchen,2.0,3691.1,0.0,UPI
+ORD-10115,2026-07-07 20:24:00,CUST-1137,Premium,Nashik,Electronics,1.0,10962.88,20.0,UPI
+ORD-10116,2026-08-27 09:57:00,CUST-1099,New,Mumbai,Apparel,2.0,624.65,20.0,Net Banking
+ORD-10117,2026-10-11 21:32:00,CUST-1080,New,Delhi,Electronics,3.0,3144.17,0.0,UPI
+ORD-10118,2026-10-02 19:52:00,CUST-1117,Regular,Bengaluru,Electronics,5.0,9365.3,0.0,Debit Card
+ORD-10119,2026-08-20 16:42:00,CUST-1064,Regular,Bengaluru,Home & Kitchen,4.0,4257.82,20.0,UPI
+ORD-10120,2026-06-16 11:02:00,CUST-1029,New,Delhi,Groceries,4.0,1224.97,10.0,Cash on Delivery
+ORD-10121,2026-06-28 17:11:00,CUST-1128,New,Nashik,Apparel,1.0,670.91,0.0,Credit Card
+ORD-10122,2026-08-26 15:13:00,CUST-1133,Regular,Hyderabad,Beauty & Personal Care,1.0,2099.24,0.0,UPI
+ORD-10123,2026-10-19 11:43:00,CUST-1132,Regular,Ahmednagar,Groceries,1.0,1746.56,0.0,Credit Card
+ORD-10124,2026-11-16 10:25:00,CUST-1084,New,Ahmednagar,Apparel,2.0,3980.85,5.0,Credit Card
+ORD-10125,2026-10-10 20:38:00,CUST-1060,Regular,Delhi,Beauty & Personal Care,1.0,1176.34,15.0,Debit Card
+ORD-10126,2026-09-24 16:48:00,CUST-1104,Regular,Pune,Groceries,1.0,2408.35,5.0,UPI
+ORD-10127,2026-09-12 21:06:00,CUST-1022,New,Ahmednagar,Home & Kitchen,4.0,5704.62,0.0,Debit Card
+ORD-10128,2026-10-25 13:08:00,CUST-1044,Regular,Mumbai,Groceries,1.0,601.92,5.0,Credit Card
+ORD-10129,2026-08-20 12:49:00,CUST-1051,Regular,Nashik,Groceries,3.0,1919.38,5.0,Debit Card
+ORD-10130,2026-10-07 14:18:00,CUST-1034,Premium,Delhi,Apparel,1.0,1453.82,5.0,Net Banking
+ORD-10131,2026-09-01 15:47:00,CUST-1012,Regular,  ahmednagar ,Books & Stationery,3.0,977.25,15.0,Credit Card
+ORD-10132,2026-07-07 20:47:00,CUST-1140,Regular,Ahmednagar,Home & Kitchen,1.0,6338.95,0.0,UPI
+ORD-10133,2026-09-21 11:17:00,CUST-1028,New,  mumbai ,Home & Kitchen,1.0,7064.52,5.0,Debit Card
+ORD-10134,2026-11-16 11:54:00,CUST-1095,New,Nashik,Electronics,3.0,6324.21,0.0,UPI
+ORD-10135,2026-09-20 14:46:00,CUST-1117,New,Ahmednagar,Apparel,1.0,,10.0,UPI
+ORD-10136,2026-06-26 19:23:00,CUST-1053,Regular,Mumbai,Electronics,3.0,15769.15,0.0,Net Banking
+ORD-10137,2026-09-28 21:24:00,CUST-1035,Regular,Pune,Groceries,5.0,1786.92,5.0,UPI
+ORD-10138,2026-07-09 20:54:00,CUST-1038,New,Hyderabad,Electronics,1.0,14254.27,10.0,UPI
+ORD-10139,2026-06-16 18:09:00,CUST-1110,New,Bengaluru,Apparel,1.0,3462.35,0.0,UPI
+ORD-10140,2026-09-07 11:45:00,CUST-1110,New,Pune,Electronics,1.0,25353.15,10.0,Credit Card
+ORD-10141,2026-08-17 12:07:00,CUST-1071,Premium,Nashik,Groceries,2.0,2086.16,0.0,Net Banking
+ORD-10142,2026-10-24 20:11:00,CUST-1135,Regular,Bengaluru,Apparel,2.0,3076.83,5.0,Credit Card
+ORD-10143,2026-09-21 13:52:00,CUST-1111,Regular,Bengaluru,Home & Kitchen,1.0,7404.06,5.0,Debit Card
+ORD-10144,2026-11-21 12:01:00,CUST-1100,Regular,Delhi,Apparel,2.0,2621.27,15.0,Net Banking
+ORD-10145,2026-08-05 12:44:00,CUST-1122,Regular,Bengaluru,Electronics,4.0,12401.0,0.0,Debit Card
+ORD-10146,2026-08-20 18:42:00,CUST-1105,Premium,Nashik,Apparel,1.0,1306.61,20.0,UPI
+ORD-10147,2026-06-24 22:08:00,CUST-1127,Regular,Mumbai,Beauty & Personal Care,1.0,1831.92,5.0,UPI
+ORD-10148,2026-06-06 20:07:00,CUST-1082,Premium,Ahmednagar,Electronics,5.0,3459.87,0.0,Credit Card
+ORD-10149,2026-06-13 20:10:00,CUST-1037,Regular,Ahmednagar,Groceries,1.0,1228.0,5.0,Debit Card
+ORD-10150,2026-10-16 19:12:00,CUST-1128,Premium,Hyderabad,Beauty & Personal Care,3.0,400.6,0.0,Credit Card
+ORD-10151,2026-09-21 19:40:00,CUST-1011,Regular,Hyderabad,Home & Kitchen,1.0,4826.18,10.0,Credit Card
+ORD-10152,2026-06-07 15:45:00,CUST-1070,Regular,Bengaluru,Groceries,3.0,744.24,5.0,Credit Card
+ORD-10153,2026-09-03 16:55:00,CUST-1066,Regular,Bengaluru,Groceries,2.0,364.26,5.0,UPI
+ORD-10154,2026-10-08 17:01:00,CUST-1022,Regular,Delhi,Electronics,3.0,13377.51,10.0,Credit Card
+ORD-10155,2026-11-20 19:30:00,CUST-1119,Regular,Bengaluru,Apparel,1.0,3157.75,15.0,UPI
+ORD-10156,2026-08-02 20:38:00,CUST-1131,Regular,Nashik,Home & Kitchen,5.0,7453.01,5.0,UPI
+ORD-10157,2026-11-23 13:16:00,CUST-1077,Regular,Hyderabad,Books & Stationery,4.0,1478.81,10.0,Debit Card
+ORD-10158,2026-09-06 15:51:00,CUST-1032,Regular,Pune,Apparel,,1656.37,0.0,UPI
+ORD-10159,2026-11-16 09:34:00,CUST-1119,Regular,Pune,Groceries,1.0,831.57,0.0,UPI
+ORD-10160,2026-09-17 17:54:00,CUST-1022,Premium,Hyderabad,Beauty & Personal Care,1.0,1990.45,0.0,Cash on Delivery
+ORD-10161,2026-10-14 09:13:00,CUST-1050,Premium,Pune,Home & Kitchen,1.0,,5.0,Credit Card
+ORD-10162,2026-11-06 18:28:00,CUST-1035,Regular,  hyderabad ,Groceries,2.0,2063.2,0.0,UPI
+ORD-10163,2026-09-06 21:01:00,CUST-1134,New,  bengaluru ,Beauty & Personal Care,1.0,2054.09,20.0,Cash on Delivery
+ORD-10164,2026-11-19 14:36:00,CUST-1081,Premium,Hyderabad,Home & Kitchen,3.0,953.91,10.0,Net Banking
+ORD-10165,2026-06-24 14:43:00,CUST-1025,Premium,Delhi,Home & Kitchen,1.0,4018.8,20.0,UPI
+ORD-10166,2026-09-16 21:37:00,CUST-1037,Regular,Pune,Beauty & Personal Care,3.0,986.49,0.0,Debit Card
+ORD-10167,2026-06-26 13:17:00,CUST-1119,New,Pune,Apparel,1.0,748.36,10.0,Credit Card
+ORD-10168,2026-07-20 19:09:00,CUST-1007,Regular,Pune,Electronics,2.0,25839.06,0.0,Credit Card
+ORD-10169,2026-07-31 11:39:00,CUST-1002,New,Nashik,Apparel,2.0,611.15,5.0,UPI
+ORD-10170,2026-10-17 15:20:00,CUST-1015,Premium,Ahmednagar,Home & Kitchen,,4612.96,5.0,Debit Card
+ORD-10171,2026-11-27 09:58:00,CUST-1063,New,Nashik,Apparel,2.0,3255.44,20.0,UPI
+ORD-10172,2026-06-28 15:58:00,CUST-1019,Regular,  pune ,Apparel,1.0,3448.29,5.0,UPI
+ORD-10173,2026-11-26 16:15:00,CUST-1121,Regular,Ahmednagar,Apparel,2.0,3754.37,20.0,Credit Card
+ORD-10174,2026-08-13 12:23:00,CUST-1096,Regular,Ahmednagar,Books & Stationery,1.0,400.75,0.0,UPI
+ORD-10175,2026-06-11 12:34:00,CUST-1127,Regular,Pune,Groceries,1.0,,15.0,UPI
+ORD-10176,2026-07-12 19:36:00,CUST-1100,Regular,Nashik,Groceries,3.0,499.73,20.0,Credit Card
+ORD-10177,2026-09-19 09:15:00,CUST-1016,Regular,Delhi,Electronics,1.0,18359.51,20.0,UPI
+ORD-10178,2026-07-30 09:05:00,CUST-1029,Regular,Mumbai,Apparel,1.0,1847.09,0.0,Credit Card
+ORD-10179,2026-08-27 15:53:00,CUST-1108,Regular,Pune,Apparel,3.0,3207.79,15.0,Cash on Delivery
+ORD-10180,2026-10-01 20:46:00,CUST-1085,Regular,Ahmednagar,Groceries,2.0,413.52,0.0,UPI
+ORD-10181,2026-06-09 13:52:00,CUST-1126,Regular,Delhi,Apparel,1.0,1427.25,5.0,UPI
+ORD-10182,2026-09-09 20:24:00,CUST-1036,New,Delhi,Home & Kitchen,1.0,1476.79,5.0,UPI
+ORD-10183,2026-07-28 21:15:00,CUST-1017,Premium,Delhi,Home & Kitchen,3.0,1605.85,5.0,Debit Card
+ORD-10184,2026-08-09 21:07:00,CUST-1126,Premium,Mumbai,Electronics,1.0,15585.68,10.0,Credit Card
+ORD-10185,2026-07-28 16:52:00,CUST-1130,New,Ahmednagar,Electronics,5.0,4363.17,5.0,UPI
+ORD-10186,2026-09-09 12:53:00,CUST-1099,Regular,Bengaluru,Apparel,1.0,,0.0,Credit Card
+ORD-10187,2026-08-29 13:08:00,CUST-1052,Regular,Delhi,Electronics,2.0,27619.91,15.0,UPI
+ORD-10188,2026-07-31 13:23:00,CUST-1075,New,Hyderabad,Apparel,1.0,1188.36,10.0,Credit Card
+ORD-10189,2026-11-29 22:41:00,CUST-1065,Premium,Ahmednagar,Beauty & Personal Care,1.0,1796.66,5.0,Credit Card
+ORD-10190,2026-08-21 20:45:00,CUST-1122,New,  bengaluru ,Groceries,2.0,2198.53,10.0,Credit Card
+ORD-10191,2026-07-27 10:12:00,CUST-1125,New,Bengaluru,Apparel,1.0,1157.36,10.0,Debit Card
+ORD-10192,2026-06-14 09:43:00,CUST-1001,Regular,Delhi,Home & Kitchen,1.0,2583.16,0.0,Credit Card
+ORD-10193,2026-07-24 21:35:00,CUST-1140,Regular,Hyderabad,Apparel,2.0,1635.25,5.0,UPI
+ORD-10194,2026-11-02 10:01:00,CUST-1057,Regular,Pune,Electronics,2.0,22511.09,15.0,UPI
+ORD-10195,2026-07-28 11:49:00,CUST-1060,Premium,Ahmednagar,Home & Kitchen,2.0,3934.79,5.0,UPI
+ORD-10196,2026-06-02 10:43:00,CUST-1121,Regular,Delhi,Electronics,,3400.3,0.0,Net Banking
+ORD-10197,2026-11-10 16:29:00,CUST-1139,Regular,Delhi,Apparel,1.0,2417.96,10.0,Net Banking
+ORD-10198,2026-06-12 16:21:00,CUST-1065,Regular,Mumbai,Groceries,1.0,1774.99,5.0,UPI
+ORD-10199,2026-11-24 12:50:00,CUST-1022,New,  bengaluru ,Beauty & Personal Care,1.0,1423.13,10.0,UPI
+ORD-10200,2026-11-02 08:21:00,CUST-1084,Regular,Nashik,Groceries,2.0,364.28,10.0,Credit Card
+ORD-10201,2026-08-11 12:48:00,CUST-1078,Premium,Bengaluru,Home & Kitchen,2.0,6024.12,15.0,Cash on Delivery
+ORD-10202,2026-08-11 16:14:00,CUST-1010,Premium,Pune,Apparel,2.0,2380.03,0.0,UPI
+ORD-10203,2026-11-02 19:37:00,CUST-1116,Premium,Pune,Beauty & Personal Care,1.0,1664.12,10.0,Cash on Delivery
+ORD-10204,2026-08-09 11:59:00,CUST-1029,Regular,Pune,Home & Kitchen,1.0,5115.85,10.0,UPI
+ORD-10205,2026-07-05 20:38:00,CUST-1088,Regular,Ahmednagar,Home & Kitchen,2.0,4553.86,10.0,Credit Card
+ORD-10206,2026-07-04 19:13:00,CUST-1116,Regular,Delhi,Beauty & Personal Care,1.0,1573.15,5.0,Net Banking
+ORD-10207,2026-10-22 12:08:00,CUST-1053,Regular,Mumbai,Groceries,1.0,1394.43,0.0,UPI
+ORD-10208,2026-09-13 18:06:00,CUST-1135,New,Delhi,Beauty & Personal Care,3.0,996.52,15.0,Credit Card
+ORD-10209,2026-07-07 19:02:00,CUST-1134,New,Ahmednagar,Home & Kitchen,3.0,1902.36,5.0,Cash on Delivery
+ORD-10210,2026-11-07 10:07:00,CUST-1033,Regular,Hyderabad,Home & Kitchen,1.0,4959.45,5.0,UPI
+ORD-10211,2026-07-24 11:54:00,CUST-1128,Premium,Delhi,Electronics,1.0,16990.2,10.0,Credit Card
+ORD-10212,2026-07-02 14:46:00,CUST-1002,Regular,Nashik,Groceries,4.0,236.91,5.0,UPI
+ORD-10213,2026-09-21 13:19:00,CUST-1077,Regular,Bengaluru,Home & Kitchen,5.0,3063.47,0.0,Debit Card
+ORD-10214,2026-10-28 19:37:00,CUST-1105,Regular,Pune,Electronics,1.0,8714.68,0.0,UPI
+ORD-10215,2026-09-26 20:45:00,CUST-1077,Regular,Nashik,Groceries,1.0,2488.78,5.0,Cash on Delivery
+ORD-10216,2026-08-04 15:00:00,CUST-1047,Premium,Delhi,Electronics,1.0,24494.49,0.0,Net Banking
+ORD-10217,2026-08-30 14:05:00,CUST-1132,Regular,Delhi,Groceries,1.0,485.14,15.0,Debit Card
+ORD-10218,2026-10-22 14:39:00,CUST-1125,Regular,Nashik,Electronics,2.0,5463.32,0.0,Credit Card
+ORD-10219,2026-08-04 21:52:00,CUST-1032,Premium,Nashik,Electronics,3.0,25173.37,15.0,UPI
+ORD-10220,2026-10-31 18:53:00,CUST-1073,New,Hyderabad,Apparel,1.0,1343.6,5.0,UPI
+ORD-10221,2026-07-19 20:17:00,CUST-1103,New,Nashik,Groceries,2.0,1946.97,15.0,UPI
+ORD-10222,2026-07-09 17:23:00,CUST-1015,Regular,Bengaluru,Beauty & Personal Care,1.0,1700.93,20.0,UPI
+ORD-10223,2026-10-14 15:34:00,CUST-1086,Premium,Nashik,Home & Kitchen,4.0,6120.3,0.0,Credit Card
+ORD-10224,2026-09-28 20:48:00,CUST-1022,Regular,Mumbai,Home & Kitchen,2.0,6205.63,0.0,Debit Card
+ORD-10225,2026-06-12 22:52:00,CUST-1123,Regular,Bengaluru,Apparel,4.0,2288.0,5.0,Net Banking
+ORD-10226,2026-09-11 15:42:00,CUST-1125,New,Bengaluru,Groceries,1.0,1424.3,15.0,UPI
+ORD-10227,2026-07-31 22:30:00,CUST-1002,Regular,Nashik,Apparel,3.0,987.25,0.0,UPI
+ORD-10228,2026-06-30 21:23:00,CUST-1001,Regular,Delhi,Electronics,3.0,21871.42,0.0,Credit Card
+ORD-10229,2026-11-29 20:05:00,CUST-1025,Regular,Bengaluru,Electronics,2.0,16063.69,5.0,UPI
+ORD-10230,2026-09-06 10:50:00,CUST-1124,Premium,Bengaluru,Home & Kitchen,1.0,632.85,10.0,Credit Card
+ORD-10231,2026-06-05 21:04:00,CUST-1063,Regular,Bengaluru,Groceries,1.0,2312.95,0.0,Debit Card
+ORD-10232,2026-09-29 16:38:00,CUST-1037,Premium,Pune,Beauty & Personal Care,2.0,344.31,5.0,UPI
+ORD-10233,2026-09-14 14:56:00,CUST-1118,New,Bengaluru,Electronics,2.0,20525.84,5.0,Credit Card
+ORD-10234,2026-08-01 16:59:00,CUST-1009,Regular,Hyderabad,Home & Kitchen,2.0,2907.36,10.0,Debit Card
+ORD-10235,2026-07-09 09:41:00,CUST-1004,Regular,Bengaluru,Electronics,1.0,6057.21,15.0,Cash on Delivery
+ORD-10236,2026-11-26 19:58:00,CUST-1066,Regular,Pune,Apparel,1.0,2876.01,20.0,Credit Card
+ORD-10237,2026-11-22 13:38:00,CUST-1053,Regular,  bengaluru ,Home & Kitchen,2.0,6266.51,10.0,UPI
+ORD-10238,2026-06-14 14:46:00,CUST-1054,Premium,Hyderabad,Electronics,1.0,17664.1,0.0,Cash on Delivery
+ORD-10239,2026-11-27 16:24:00,CUST-1045,Regular,Mumbai,Groceries,2.0,1191.87,5.0,Credit Card
+ORD-10240,2026-06-04 12:01:00,CUST-1017,Regular,Delhi,Books & Stationery,2.0,197.9,5.0,UPI
+ORD-10241,2026-08-25 12:32:00,CUST-1004,Regular,Nashik,Electronics,2.0,4072.08,0.0,Cash on Delivery
+ORD-10242,2026-08-11 12:58:00,CUST-1088,Regular,Delhi,Home & Kitchen,5.0,4732.06,0.0,Cash on Delivery
+ORD-10243,2026-08-14 17:55:00,CUST-1099,Regular,Hyderabad,Apparel,5.0,2769.71,0.0,UPI
+ORD-10244,2026-10-21 08:59:00,CUST-1023,Premium,Delhi,Apparel,1.0,3489.37,10.0,Credit Card
+ORD-10245,2026-11-15 20:33:00,CUST-1094,Regular,Delhi,Apparel,2.0,2939.49,0.0,UPI
+ORD-10246,2026-09-30 14:17:00,CUST-1046,Regular,Pune,Books & Stationery,3.0,449.35,0.0,Debit Card
+ORD-10247,2026-10-04 08:09:00,CUST-1035,Regular,Nashik,Electronics,2.0,26616.98,0.0,Credit Card
+ORD-10248,2026-06-30 12:34:00,CUST-1066,Regular,Mumbai,Apparel,1.0,2399.3,0.0,Debit Card
+ORD-10249,2026-07-02 13:36:00,CUST-1014,Regular,Ahmednagar,Groceries,2.0,1832.0,15.0,Credit Card
+ORD-10250,2026-06-26 17:18:00,CUST-1079,New,Delhi,Electronics,3.0,18285.2,15.0,UPI
+ORD-10251,2026-06-13 19:05:00,CUST-1083,Regular,Hyderabad,Beauty & Personal Care,1.0,1407.49,10.0,Net Banking
+ORD-10252,2026-10-19 10:56:00,CUST-1046,Regular,Hyderabad,Groceries,1.0,1804.84,10.0,Credit Card
+ORD-10253,2026-06-01 14:36:00,CUST-1111,New,Bengaluru,Apparel,1.0,993.51,15.0,Debit Card
+ORD-10254,2026-11-12 21:22:00,CUST-1108,Regular,Hyderabad,Home & Kitchen,1.0,434.39,10.0,Credit Card
+ORD-10255,2026-10-29 20:38:00,CUST-1087,Regular,Hyderabad,Beauty & Personal Care,3.0,733.92,0.0,UPI
+ORD-10256,2026-07-29 15:22:00,CUST-1058,Regular,Delhi,Home & Kitchen,1.0,3536.5,15.0,Cash on Delivery
+ORD-10257,2026-09-29 18:20:00,CUST-1086,Premium,Pune,Beauty & Personal Care,3.0,1659.94,15.0,Debit Card
+ORD-10258,2026-10-15 21:32:00,CUST-1123,Regular,Nashik,Groceries,1.0,926.43,5.0,UPI
+ORD-10259,2026-11-19 12:57:00,CUST-1135,Regular,Pune,Electronics,1.0,12231.59,0.0,Credit Card
+ORD-10260,2026-08-08 18:42:00,CUST-1064,Regular,Pune,Electronics,1.0,27285.9,0.0,UPI
+ORD-10261,2026-06-12 12:11:00,CUST-1076,Regular,Mumbai,Electronics,1.0,10639.37,5.0,Net Banking
+ORD-10262,2026-09-13 10:50:00,CUST-1109,New,Pune,Electronics,2.0,2680.33,10.0,UPI
+ORD-10263,2026-06-28 12:51:00,CUST-1001,Regular,Nashik,Beauty & Personal Care,2.0,1496.01,10.0,UPI
+ORD-10264,2026-10-21 22:58:00,CUST-1020,Regular,Delhi,Electronics,4.0,3064.11,0.0,UPI
+ORD-10265,2026-07-02 22:42:00,CUST-1095,Regular,  bengaluru ,Electronics,5.0,18112.69,10.0,Credit Card
+ORD-10266,2026-06-05 10:03:00,CUST-1102,Regular,Delhi,Books & Stationery,2.0,496.4,0.0,UPI
+ORD-10267,2026-07-17 10:33:00,CUST-1022,New,Bengaluru,Home & Kitchen,2.0,5368.45,5.0,Credit Card
+ORD-10268,2026-07-09 10:06:00,CUST-1050,Regular,Hyderabad,Books & Stationery,1.0,711.55,0.0,Debit Card
+ORD-10269,2026-10-31 20:16:00,CUST-1107,Premium,Pune,Apparel,1.0,544.48,0.0,UPI
+ORD-10270,2026-06-25 10:31:00,CUST-1023,Regular,Bengaluru,Groceries,1.0,1311.08,0.0,UPI
+ORD-10271,2026-06-25 17:06:00,CUST-1049,New,Nashik,Beauty & Personal Care,4.0,1346.78,0.0,Credit Card
+ORD-10272,2026-06-17 13:06:00,CUST-1080,Regular,  mumbai ,Apparel,1.0,2210.41,15.0,Credit Card
+ORD-10273,2026-08-03 11:57:00,CUST-1135,Premium,Delhi,Apparel,1.0,1297.28,10.0,Debit Card
+ORD-10274,2026-09-25 09:39:00,CUST-1039,Premium,Pune,Home & Kitchen,1.0,4185.85,0.0,UPI
+ORD-10275,2026-10-12 16:34:00,CUST-1069,Regular,Mumbai,Electronics,1.0,13416.78,10.0,UPI
+ORD-10276,2026-06-16 09:43:00,CUST-1009,New,  delhi ,Books & Stationery,1.0,579.88,20.0,Cash on Delivery
+ORD-10277,2026-07-06 11:44:00,CUST-1012,Premium,Pune,Home & Kitchen,1.0,,0.0,Debit Card
+ORD-10278,2026-11-10 12:30:00,CUST-1133,Regular,Pune,Home & Kitchen,1.0,,15.0,UPI
+ORD-10279,2026-07-05 20:20:00,CUST-1023,Premium,Nashik,Home & Kitchen,1.0,6669.2,5.0,Credit Card
+ORD-10280,2026-11-11 13:02:00,CUST-1070,Premium,Mumbai,Groceries,1.0,1102.23,0.0,Debit Card
+ORD-10281,2026-06-23 13:18:00,CUST-1098,New,Hyderabad,Apparel,2.0,1710.75,5.0,UPI
+ORD-10282,2026-09-20 21:00:00,CUST-1064,New,Bengaluru,Beauty & Personal Care,2.0,567.2,5.0,Credit Card
+ORD-10283,2026-09-04 13:26:00,CUST-1020,Premium,Delhi,Electronics,,20343.3,20.0,Cash on Delivery
+ORD-10284,2026-11-03 20:04:00,CUST-1074,Regular,Bengaluru,Electronics,2.0,4528.68,10.0,UPI
+ORD-10285,2026-09-07 10:30:00,CUST-1042,Regular,Bengaluru,Home & Kitchen,2.0,1114.76,0.0,Net Banking
+ORD-10286,2026-08-03 16:09:00,CUST-1013,Premium,Hyderabad,Beauty & Personal Care,2.0,916.42,5.0,Credit Card
+ORD-10287,2026-11-29 13:19:00,CUST-1001,Regular,Bengaluru,Books & Stationery,1.0,483.67,5.0,UPI
+ORD-10288,2026-07-19 20:19:00,CUST-1097,New,Pune,Beauty & Personal Care,2.0,,10.0,Debit Card
+ORD-10289,2026-07-18 20:27:00,CUST-1001,Premium,Nashik,Books & Stationery,1.0,1367.11,10.0,UPI
+ORD-10290,2026-10-24 14:33:00,CUST-1078,New,Nashik,Apparel,1.0,3882.67,5.0,Credit Card
+ORD-10291,2026-09-09 19:41:00,CUST-1095,Premium,Mumbai,Apparel,3.0,2967.34,5.0,UPI
+ORD-10292,2026-07-13 19:43:00,CUST-1055,Regular,Nashik,Beauty & Personal Care,1.0,1438.55,15.0,Credit Card
+ORD-10293,2026-09-20 13:40:00,CUST-1135,New,Bengaluru,Groceries,2.0,1503.35,15.0,Debit Card
+ORD-10294,2026-09-05 20:31:00,CUST-1016,Regular,Ahmednagar,Home & Kitchen,2.0,1621.41,10.0,UPI
+ORD-10295,2026-06-05 11:28:00,CUST-1099,Regular,Hyderabad,Beauty & Personal Care,1.0,1193.55,0.0,UPI
+ORD-10296,2026-06-26 15:19:00,CUST-1068,New,Nashik,Beauty & Personal Care,3.0,1309.99,0.0,Credit Card
+ORD-10297,2026-11-19 21:29:00,CUST-1088,New,Bengaluru,Apparel,1.0,2316.29,10.0,UPI
+ORD-10298,2026-09-12 13:50:00,CUST-1107,Regular,Mumbai,Books & Stationery,3.0,1245.46,5.0,UPI
+ORD-10299,2026-06-09 20:45:00,CUST-1057,Regular,Hyderabad,Beauty & Personal Care,2.0,749.52,0.0,Credit Card
+ORD-10300,2026-07-13 10:48:00,CUST-1007,New,Mumbai,Groceries,3.0,871.97,0.0,UPI
+ORD-10301,2026-08-20 08:56:00,CUST-1021,Premium,Bengaluru,Apparel,2.0,954.09,0.0,UPI
+ORD-10302,2026-08-20 11:21:00,CUST-1045,Regular,Ahmednagar,Home & Kitchen,2.0,6719.83,10.0,Net Banking
+ORD-10303,2026-11-15 12:38:00,CUST-1015,Premium,Mumbai,Groceries,3.0,1488.5,10.0,UPI
+ORD-10304,2026-09-27 09:16:00,CUST-1115,Regular,Pune,Beauty & Personal Care,3.0,671.46,5.0,UPI
+ORD-10305,2026-11-14 12:18:00,CUST-1045,New,Ahmednagar,Apparel,1.0,3506.12,0.0,UPI
+ORD-10306,2026-08-11 14:14:00,CUST-1030,Regular,Nashik,Electronics,4.0,26478.51,10.0,Credit Card
+ORD-10307,2026-08-08 17:19:00,CUST-1039,Regular,  nashik ,Apparel,3.0,1709.48,15.0,Credit Card
+ORD-10308,2026-09-19 14:36:00,CUST-1006,Premium,Hyderabad,Electronics,1.0,4099.27,20.0,UPI
+ORD-10309,2026-10-15 12:53:00,CUST-1081,Regular,Nashik,Apparel,1.0,664.84,5.0,Debit Card
+ORD-10310,2026-11-23 19:59:00,CUST-1120,New,Delhi,Apparel,3.0,3068.68,10.0,Credit Card
+ORD-10311,2026-10-11 20:49:00,CUST-1135,New,Ahmednagar,Home & Kitchen,3.0,4055.07,5.0,Net Banking
+ORD-10312,2026-07-11 19:15:00,CUST-1112,New,Delhi,Home & Kitchen,1.0,4510.99,20.0,Credit Card
+ORD-10313,2026-10-18 12:18:00,CUST-1012,Regular,Delhi,Electronics,1.0,21217.04,15.0,UPI
+ORD-10314,2026-06-28 13:59:00,CUST-1013,Regular,Nashik,Apparel,4.0,1472.51,0.0,UPI
+ORD-10315,2026-08-13 20:40:00,CUST-1111,Premium,Bengaluru,Groceries,4.0,1649.49,20.0,Cash on Delivery
+ORD-10316,2026-08-05 21:31:00,CUST-1135,Regular,Mumbai,Electronics,4.0,24492.18,0.0,UPI
+ORD-10317,2026-09-08 19:38:00,CUST-1059,Regular,Hyderabad,Electronics,2.0,,10.0,UPI
+ORD-10318,2026-09-21 20:56:00,CUST-1080,Regular,Delhi,Electronics,2.0,5828.81,10.0,UPI
+ORD-10319,2026-09-24 18:46:00,CUST-1076,Regular,  pune ,Apparel,2.0,1478.39,15.0,UPI
+ORD-10320,2026-10-22 15:24:00,CUST-1041,Premium,Mumbai,Books & Stationery,1.0,991.89,10.0,UPI
+ORD-10321,2026-06-08 16:57:00,CUST-1103,Regular,Nashik,Groceries,2.0,1677.27,10.0,UPI
+ORD-10322,2026-08-09 15:48:00,CUST-1099,Premium,Hyderabad,Apparel,,1867.36,0.0,UPI
+ORD-10323,2026-07-01 15:37:00,CUST-1052,New,Pune,Books & Stationery,2.0,586.57,0.0,UPI
+ORD-10324,2026-08-05 21:43:00,CUST-1100,New,Bengaluru,Electronics,1.0,27704.54,5.0,Net Banking
+ORD-10325,2026-08-28 16:30:00,CUST-1130,Regular,Ahmednagar,Books & Stationery,1.0,492.94,10.0,UPI
+ORD-10326,2026-06-20 18:22:00,CUST-1114,Regular,Pune,Electronics,2.0,23782.01,5.0,Credit Card
+ORD-10327,2026-08-13 17:31:00,CUST-1093,Regular,Nashik,Beauty & Personal Care,1.0,1002.43,0.0,Cash on Delivery
+ORD-10328,2026-06-19 21:08:00,CUST-1075,Regular,Hyderabad,Electronics,2.0,16900.58,15.0,UPI
+ORD-10329,2026-08-05 12:04:00,CUST-1027,Regular,Ahmednagar,Apparel,2.0,2770.86,0.0,UPI
+ORD-10330,2026-09-24 19:56:00,CUST-1010,Regular,Pune,Beauty & Personal Care,1.0,824.89,20.0,UPI
+ORD-10331,2026-11-18 10:20:00,CUST-1070,New,Nashik,Apparel,2.0,953.05,0.0,UPI
+ORD-10332,2026-11-14 11:03:00,CUST-1070,Premium,Hyderabad,Home & Kitchen,1.0,1797.56,0.0,UPI
+ORD-10333,2026-06-12 22:59:00,CUST-1138,Regular,Delhi,Apparel,1.0,750.42,5.0,UPI
+ORD-10334,2026-09-27 14:42:00,CUST-1120,Regular,Delhi,Electronics,1.0,13961.78,0.0,UPI
+ORD-10335,2026-07-05 09:55:00,CUST-1080,Regular,Nashik,Electronics,1.0,18335.14,0.0,Debit Card
+ORD-10336,2026-10-13 21:47:00,CUST-1092,Regular,Bengaluru,Apparel,1.0,1175.85,15.0,UPI
+ORD-10337,2026-09-29 20:18:00,CUST-1054,Regular,Bengaluru,Groceries,1.0,1455.12,5.0,Cash on Delivery
+ORD-10338,2026-08-01 19:22:00,CUST-1133,New,Bengaluru,Home & Kitchen,1.0,2243.57,0.0,Net Banking
+ORD-10339,2026-08-28 19:58:00,CUST-1023,Regular,Ahmednagar,Apparel,1.0,3835.97,15.0,Debit Card
+ORD-10340,2026-09-19 12:25:00,CUST-1005,Regular,Pune,Beauty & Personal Care,1.0,601.97,10.0,Credit Card
+ORD-10341,2026-08-25 21:32:00,CUST-1076,Regular,Nashik,Apparel,2.0,1458.71,0.0,Debit Card
+ORD-10342,2026-07-10 18:35:00,CUST-1097,Premium,Nashik,Beauty & Personal Care,1.0,612.59,0.0,UPI
+ORD-10343,2026-09-16 16:54:00,CUST-1046,Premium,Nashik,Beauty & Personal Care,2.0,435.19,10.0,UPI
+ORD-10344,2026-10-07 20:57:00,CUST-1125,Regular,Hyderabad,Home & Kitchen,1.0,6541.8,5.0,Credit Card
+ORD-10345,2026-06-10 16:25:00,CUST-1072,Premium,  mumbai ,Groceries,2.0,2288.82,10.0,Debit Card
+ORD-10346,2026-09-02 12:28:00,CUST-1005,Regular,Pune,Apparel,1.0,2350.41,5.0,Credit Card
+ORD-10347,2026-08-15 10:54:00,CUST-1064,New,Hyderabad,Apparel,2.0,2157.95,0.0,UPI
+ORD-10348,2026-08-12 15:32:00,CUST-1135,Premium,Delhi,Home & Kitchen,1.0,2166.05,5.0,Credit Card
+ORD-10349,2026-07-04 11:43:00,CUST-1098,Regular,Delhi,Home & Kitchen,2.0,7398.56,15.0,UPI
+ORD-10350,2026-11-30 20:33:00,CUST-1040,Regular,Delhi,Electronics,1.0,15063.23,10.0,UPI
+ORD-10351,2026-06-06 19:44:00,CUST-1027,Premium,Mumbai,Electronics,1.0,23670.37,10.0,UPI
+ORD-10352,2026-06-16 10:40:00,CUST-1137,Regular,Mumbai,Apparel,,896.2,0.0,UPI
+ORD-10353,2026-11-24 12:33:00,CUST-1137,Regular,  ahmednagar ,Electronics,2.0,25499.63,0.0,UPI
+ORD-10354,2026-09-25 20:46:00,CUST-1067,New,Pune,Apparel,2.0,3537.54,10.0,UPI
+ORD-10355,2026-06-28 17:11:00,CUST-1119,New,Pune,Electronics,1.0,,0.0,UPI
+ORD-10356,2026-11-17 16:41:00,CUST-1060,New,Nashik,Books & Stationery,1.0,1347.37,15.0,Credit Card
+ORD-10357,2026-09-02 20:24:00,CUST-1041,Premium,Delhi,Beauty & Personal Care,1.0,,0.0,UPI
+ORD-10358,2026-09-14 18:59:00,CUST-1012,New,Mumbai,Beauty & Personal Care,4.0,553.73,0.0,UPI
+ORD-10359,2026-10-29 19:28:00,CUST-1140,Premium,Mumbai,Apparel,2.0,,10.0,UPI
+ORD-10360,2026-07-13 20:15:00,CUST-1001,New,Mumbai,Books & Stationery,2.0,996.05,10.0,UPI
+ORD-10361,2026-10-28 17:12:00,CUST-1009,Regular,Nashik,Beauty & Personal Care,2.0,1323.12,0.0,Cash on Delivery
+ORD-10362,2026-07-18 09:01:00,CUST-1072,Premium,Ahmednagar,Electronics,3.0,14535.55,0.0,UPI
+ORD-10363,2026-10-12 20:31:00,CUST-1026,New,Bengaluru,Groceries,3.0,2383.16,15.0,Debit Card
+ORD-10364,2026-10-08 17:14:00,CUST-1093,Regular,Delhi,Books & Stationery,2.0,572.75,10.0,Credit Card
+ORD-10365,2026-08-14 11:30:00,CUST-1083,New,Delhi,Electronics,1.0,13378.07,0.0,UPI
+ORD-10366,2026-06-20 21:50:00,CUST-1043,Regular,Bengaluru,Home & Kitchen,1.0,2671.74,5.0,Debit Card
+ORD-10367,2026-09-21 19:10:00,CUST-1022,Regular,Nashik,Home & Kitchen,1.0,5038.11,5.0,UPI
+ORD-10368,2026-08-07 11:52:00,CUST-1052,Regular,  bengaluru ,Home & Kitchen,4.0,4627.37,5.0,Debit Card
+ORD-10369,2026-07-23 12:18:00,CUST-1086,Regular,Bengaluru,Home & Kitchen,1.0,498.21,5.0,UPI
+ORD-10370,2026-10-25 14:49:00,CUST-1081,Regular,Ahmednagar,Apparel,1.0,603.41,15.0,UPI
+ORD-10371,2026-09-11 15:06:00,CUST-1054,New,Hyderabad,Electronics,,10152.92,15.0,Cash on Delivery
+ORD-10372,2026-10-03 17:08:00,CUST-1007,Regular,Nashik,Groceries,2.0,1718.04,0.0,Cash on Delivery
+ORD-10373,2026-11-30 12:59:00,CUST-1127,Regular,Pune,Electronics,1.0,5659.97,10.0,Credit Card
+ORD-10374,2026-08-22 18:27:00,CUST-1111,Premium,Delhi,Home & Kitchen,3.0,2087.63,20.0,UPI
+ORD-10375,2026-07-09 11:59:00,CUST-1038,New,Pune,Apparel,2.0,2366.67,15.0,Debit Card
+ORD-10376,2026-06-02 14:07:00,CUST-1058,Premium,Ahmednagar,Electronics,2.0,14012.1,5.0,Credit Card
+ORD-10377,2026-09-27 13:25:00,CUST-1107,Premium,Hyderabad,Beauty & Personal Care,1.0,486.93,0.0,Net Banking
+ORD-10378,2026-11-01 17:14:00,CUST-1108,Regular,Hyderabad,Groceries,2.0,1482.14,10.0,UPI
+ORD-10379,2026-11-16 09:02:00,CUST-1139,New,Nashik,Groceries,1.0,2190.08,5.0,UPI
+ORD-10380,2026-07-14 19:00:00,CUST-1036,Regular,Nashik,Groceries,1.0,851.64,10.0,Debit Card
+ORD-10381,2026-06-19 18:09:00,CUST-1106,Regular,  delhi ,Books & Stationery,1.0,476.54,15.0,Net Banking
+ORD-10382,2026-07-27 10:49:00,CUST-1069,New,Ahmednagar,Electronics,3.0,11514.35,0.0,Cash on Delivery
+ORD-10383,2026-06-14 20:38:00,CUST-1033,Regular,Ahmednagar,Groceries,2.0,1967.84,15.0,Cash on Delivery
+ORD-10384,2026-08-23 21:37:00,CUST-1139,New,Hyderabad,Apparel,1.0,1135.35,5.0,UPI
+ORD-10385,2026-06-14 15:40:00,CUST-1046,Regular,Ahmednagar,Electronics,3.0,28263.54,0.0,Credit Card
+ORD-10386,2026-09-01 18:06:00,CUST-1119,Regular,Mumbai,Electronics,2.0,27310.79,15.0,Credit Card
+ORD-10387,2026-11-04 19:20:00,CUST-1025,Regular,Mumbai,Apparel,,1448.46,0.0,UPI
+ORD-10388,2026-10-16 15:18:00,CUST-1119,Regular,Mumbai,Apparel,4.0,3980.81,0.0,Net Banking
+ORD-10389,2026-07-23 21:41:00,CUST-1064,New,Nashik,Beauty & Personal Care,2.0,458.36,0.0,UPI
+ORD-10390,2026-11-29 13:02:00,CUST-1093,Regular,Pune,Beauty & Personal Care,1.0,782.72,0.0,Net Banking
+ORD-10391,2026-10-20 13:59:00,CUST-1040,Regular,Pune,Books & Stationery,3.0,211.86,10.0,UPI
+ORD-10392,2026-08-16 15:24:00,CUST-1074,Regular,Mumbai,Groceries,1.0,2164.41,10.0,UPI
+ORD-10393,2026-08-20 13:10:00,CUST-1112,Premium,Bengaluru,Electronics,1.0,9664.82,5.0,UPI
+ORD-10394,2026-08-16 17:26:00,CUST-1038,New,Ahmednagar,Apparel,2.0,2565.29,0.0,UPI
+ORD-10395,2026-06-23 12:20:00,CUST-1128,Regular,Delhi,Home & Kitchen,1.0,3310.21,15.0,Credit Card
+ORD-10396,2026-09-09 09:04:00,CUST-1063,Regular,Bengaluru,Electronics,3.0,7704.04,0.0,Credit Card
+ORD-10397,2026-08-26 22:24:00,CUST-1010,New,Nashik,Apparel,4.0,2187.88,5.0,Credit Card
+ORD-10398,2026-10-13 19:12:00,CUST-1091,Regular,Pune,Apparel,2.0,,5.0,UPI
+ORD-10399,2026-09-09 22:18:00,CUST-1129,Regular,Delhi,Apparel,1.0,785.72,10.0,Debit Card
+ORD-10400,2026-10-17 21:16:00,CUST-1045,New,Bengaluru,Electronics,2.0,20324.16,0.0,Debit Card
+ORD-10401,2026-08-26 19:48:00,CUST-1058,Regular,Pune,Apparel,1.0,1229.54,5.0,Debit Card
+ORD-10402,2026-07-11 16:14:00,CUST-1076,Premium,Delhi,Home & Kitchen,1.0,7077.34,0.0,Debit Card
+ORD-10403,2026-11-02 21:47:00,CUST-1084,Regular,Mumbai,Apparel,1.0,1906.59,5.0,Net Banking
+ORD-10404,2026-06-03 15:52:00,CUST-1039,Regular,Hyderabad,Electronics,1.0,1794.73,0.0,Credit Card
+ORD-10405,2026-06-14 11:48:00,CUST-1013,Regular,Delhi,Electronics,1.0,22823.17,10.0,UPI
+ORD-10406,2026-11-05 11:39:00,CUST-1042,Regular,Hyderabad,Home & Kitchen,1.0,6691.15,10.0,UPI
+ORD-10407,2026-10-24 19:13:00,CUST-1055,Premium,Nashik,Groceries,2.0,1543.28,5.0,UPI
+ORD-10408,2026-11-02 22:23:00,CUST-1032,Premium,Nashik,Beauty & Personal Care,1.0,1897.64,10.0,Credit Card
+ORD-10409,2026-10-09 13:29:00,CUST-1026,New,Delhi,Apparel,3.0,2271.31,10.0,UPI
+ORD-10410,2026-06-08 21:23:00,CUST-1046,New,Delhi,Groceries,1.0,697.44,5.0,UPI
+ORD-10411,2026-09-29 13:28:00,CUST-1031,Premium,Ahmednagar,Apparel,1.0,1062.32,15.0,Credit Card
+ORD-10412,2026-10-21 19:21:00,CUST-1089,Premium,Delhi,Groceries,2.0,776.09,0.0,Cash on Delivery
+ORD-10413,2026-10-25 19:39:00,CUST-1032,Regular,Hyderabad,Home & Kitchen,2.0,6083.77,10.0,UPI
+ORD-10414,2026-07-11 11:09:00,CUST-1069,Regular,Pune,Beauty & Personal Care,,722.82,10.0,UPI
+ORD-10415,2026-07-01 20:19:00,CUST-1082,New,Delhi,Electronics,2.0,18582.91,0.0,Net Banking
+ORD-10416,2026-07-15 13:18:00,CUST-1089,Regular,Hyderabad,Beauty & Personal Care,1.0,685.67,0.0,Net Banking
+ORD-10417,2026-11-15 15:10:00,CUST-1050,Premium,Delhi,Groceries,2.0,1016.33,0.0,UPI
+ORD-10418,2026-11-01 14:42:00,CUST-1033,Regular,Mumbai,Electronics,3.0,13587.65,10.0,UPI
+ORD-10419,2026-09-18 20:55:00,CUST-1124,Regular,Bengaluru,Home & Kitchen,2.0,3854.64,5.0,UPI
+ORD-10420,2026-06-13 16:02:00,CUST-1087,New,Nashik,Home & Kitchen,1.0,580.28,15.0,Debit Card
+ORD-10421,2026-08-17 22:14:00,CUST-1033,Regular,Hyderabad,Apparel,1.0,1026.6,5.0,UPI
+ORD-10422,2026-06-11 17:32:00,CUST-1085,Regular,  delhi ,Home & Kitchen,3.0,1253.03,0.0,UPI
+ORD-10423,2026-08-10 16:16:00,CUST-1042,New,Nashik,Books & Stationery,2.0,841.49,5.0,UPI
+ORD-10424,2026-11-02 17:10:00,CUST-1059,Premium,  bengaluru ,Home & Kitchen,1.0,1460.53,10.0,UPI
+ORD-10425,2026-10-31 14:20:00,CUST-1140,New,Pune,Books & Stationery,1.0,541.13,10.0,Net Banking
+ORD-10426,2026-10-14 15:49:00,CUST-1024,Regular,Delhi,Home & Kitchen,1.0,2490.35,10.0,Credit Card
+ORD-10427,2026-07-03 19:36:00,CUST-1008,Regular,Delhi,Groceries,1.0,2351.91,20.0,Credit Card
+ORD-10428,2026-10-21 22:55:00,CUST-1042,New,Mumbai,Home & Kitchen,1.0,696.22,0.0,Credit Card
+ORD-10429,2026-10-09 17:37:00,CUST-1045,New,Bengaluru,Electronics,1.0,2595.85,15.0,Credit Card
+ORD-10430,2026-11-27 12:28:00,CUST-1009,Regular,  pune ,Beauty & Personal Care,2.0,788.77,0.0,UPI
+ORD-10431,2026-09-21 19:38:00,CUST-1052,Premium,Bengaluru,Books & Stationery,1.0,1417.36,5.0,Credit Card
+ORD-10432,2026-07-16 08:11:00,CUST-1071,Regular,Pune,Beauty & Personal Care,1.0,340.37,0.0,Debit Card
+ORD-10433,2026-08-22 17:53:00,CUST-1086,New,Ahmednagar,Electronics,1.0,25318.69,5.0,Cash on Delivery
+ORD-10434,2026-11-29 12:15:00,CUST-1024,Regular,Ahmednagar,Apparel,,1704.77,5.0,Cash on Delivery
+ORD-10435,2026-06-26 21:57:00,CUST-1057,Regular,Nashik,Electronics,1.0,3511.47,0.0,UPI
+ORD-10436,2026-08-18 15:28:00,CUST-1020,New,  delhi ,Electronics,1.0,16922.69,0.0,Net Banking
+ORD-10437,2026-10-12 11:11:00,CUST-1062,Regular,Hyderabad,Apparel,2.0,1916.59,10.0,UPI
+ORD-10438,2026-09-09 20:06:00,CUST-1068,Premium,Pune,Home & Kitchen,2.0,5035.75,0.0,Net Banking
+ORD-10439,2026-11-29 17:39:00,CUST-1022,Regular,Nashik,Home & Kitchen,1.0,3401.63,0.0,Net Banking
+ORD-10440,2026-09-18 20:49:00,CUST-1054,Regular,Nashik,Beauty & Personal Care,4.0,1205.28,15.0,Debit Card
+ORD-10441,2026-11-21 11:11:00,CUST-1110,Regular,Mumbai,Books & Stationery,5.0,557.6,5.0,Credit Card
+ORD-10442,2026-07-22 12:59:00,CUST-1037,Premium,Nashik,Beauty & Personal Care,3.0,1551.92,5.0,UPI
+ORD-10443,2026-11-24 13:11:00,CUST-1060,Regular,Nashik,Electronics,5.0,18885.31,0.0,UPI
+ORD-10444,2026-08-30 18:05:00,CUST-1121,Premium,  ahmednagar ,Electronics,1.0,26742.42,0.0,Cash on Delivery
+ORD-10445,2026-07-22 11:14:00,CUST-1051,New,Nashik,Apparel,3.0,1702.32,10.0,UPI
+ORD-10446,2026-11-03 10:17:00,CUST-1102,New,Hyderabad,Apparel,3.0,647.19,5.0,Debit Card
+ORD-10447,2026-09-23 14:35:00,CUST-1051,Regular,Hyderabad,Groceries,4.0,1696.17,20.0,Net Banking
+ORD-10448,2026-06-09 13:49:00,CUST-1021,Premium,Hyderabad,Beauty & Personal Care,1.0,,10.0,Debit Card
+ORD-10449,2026-07-07 19:13:00,CUST-1110,Regular,Delhi,Apparel,1.0,3024.53,15.0,UPI
+ORD-10450,2026-10-30 15:58:00,CUST-1061,Premium,Pune,Apparel,2.0,3754.64,5.0,UPI
+ORD-10408,2026-11-02 22:23:00,CUST-1032,Premium,Nashik,Beauty & Personal Care,1.0,1897.64,10.0,Credit Card
+ORD-10445,2026-07-22 11:14:00,CUST-1051,New,Nashik,Apparel,3.0,1702.32,10.0,UPI
+ORD-10118,2026-10-02 19:52:00,CUST-1117,Regular,Bengaluru,Electronics,5.0,9365.3,0.0,Debit Card
+ORD-10031,2026-08-29 14:39:00,CUST-1109,Premium,Delhi,Books & Stationery,1.0,310.64,0.0,UPI
+ORD-10416,2026-07-15 13:18:00,CUST-1089,Regular,Hyderabad,Beauty & Personal Care,1.0,685.67,0.0,Net Banking
+ORD-10158,2026-09-06 15:51:00,CUST-1032,Regular,Pune,Apparel,,1656.37,0.0,UPI
+ORD-10326,2026-06-20 18:22:00,CUST-1114,Regular,Pune,Electronics,2.0,23782.01,5.0,Credit Card
+ORD-10448,2026-06-09 13:49:00,CUST-1021,Premium,Hyderabad,Beauty & Personal Care,1.0,,10.0,Debit Card
+ORD-10269,2026-10-31 20:16:00,CUST-1107,Premium,Pune,Apparel,1.0,544.48,0.0,UPI
+ORD-10298,2026-09-12 13:50:00,CUST-1107,Regular,Mumbai,Books & Stationery,3.0,1245.46,5.0,UPI
+ORD-10132,2026-07-07 20:47:00,CUST-1140,Regular,Ahmednagar,Home & Kitchen,1.0,6338.95,0.0,UPI
+ORD-10431,2026-09-21 19:38:00,CUST-1052,Premium,Bengaluru,Books & Stationery,1.0,1417.36,5.0,Credit Card
